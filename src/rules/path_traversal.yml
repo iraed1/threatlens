@@ -1,0 +1,24 @@
+title: Path Traversal Attempt
+id: tl-web-traversal
+status: stable
+description: Request URI attempts directory traversal using ../ or encoded equivalents.
+author: Raed Alomari
+level: high
+tags:
+  - attack.initial_access
+  - attack.t1190
+  - attack.discovery
+  - attack.t1083
+logsource:
+  category: webserver
+detection:
+  selection:
+    url|contains:
+      - ../
+      - ..\
+      - '%2e%2e%2f'
+      - '%2e%2e/'
+      - '..%2f'
+  condition: selection
+falsepositives:
+  - Poorly written clients with relative paths

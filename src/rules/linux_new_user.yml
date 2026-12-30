@@ -1,0 +1,17 @@
+title: New Local User Created on Linux
+id: tl-linux-useradd
+status: stable
+description: useradd created a local account, a common persistence technique after privilege escalation.
+author: Raed Alomari
+level: high
+tags:
+  - attack.persistence
+  - attack.t1136.001
+logsource:
+  product: linux
+detection:
+  selection:
+    action: useradd
+  condition: selection
+falsepositives:
+  - Provisioning and configuration management

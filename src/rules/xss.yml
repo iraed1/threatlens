@@ -1,0 +1,23 @@
+title: Cross-Site Scripting Probe
+id: tl-web-xss
+status: stable
+description: Request URI contains script tags or common XSS probes.
+author: Raed Alomari
+level: medium
+tags:
+  - attack.initial_access
+  - attack.t1190
+logsource:
+  category: webserver
+detection:
+  selection:
+    url|contains:
+      - <script
+      - javascript:
+      - onerror=
+      - onload=
+      - alert(
+      - document.cookie
+  condition: selection
+falsepositives:
+  - Applications that echo markup in query strings

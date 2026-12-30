@@ -1,0 +1,24 @@
+title: Suspicious Cron Command
+id: tl-cron-persistence
+status: experimental
+description: Cron executed a command that downloads or interprets remote content, a common Linux persistence pattern.
+author: Raed Alomari
+level: medium
+tags:
+  - attack.persistence
+  - attack.t1053.003
+logsource:
+  product: linux
+detection:
+  selection:
+    action: cron
+    CommandLine|contains:
+      - curl
+      - wget
+      - base64
+      - /tmp/
+      - bash -c
+      - python
+  condition: selection
+falsepositives:
+  - Backup jobs that pull artifacts

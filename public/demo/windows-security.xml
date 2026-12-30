@@ -1,0 +1,182 @@
+<Events>
+  <Event>
+    <System>
+      <Provider Name="Microsoft-Windows-Security-Auditing"/>
+      <EventID>4625</EventID>
+      <TimeCreated SystemTime="2026-03-18T04:15:10.000Z"/>
+      <Computer>win-dc-01</Computer>
+    </System>
+    <EventData>
+      <Data Name="TargetUserName">administrator</Data>
+      <Data Name="IpAddress">45.155.205.77</Data>
+      <Data Name="LogonType">3</Data>
+      <Data Name="Status">0xc000006d</Data>
+      <Data Name="WorkstationName">WIN-FIN-07</Data>
+    </EventData>
+  </Event>
+  <Event>
+    <System>
+      <Provider Name="Microsoft-Windows-Security-Auditing"/>
+      <EventID>4625</EventID>
+      <TimeCreated SystemTime="2026-03-18T04:15:18.000Z"/>
+      <Computer>win-dc-01</Computer>
+    </System>
+    <EventData>
+      <Data Name="TargetUserName">administrator</Data>
+      <Data Name="IpAddress">45.155.205.77</Data>
+      <Data Name="LogonType">3</Data>
+      <Data Name="Status">0xc000006d</Data>
+      <Data Name="WorkstationName">WIN-FIN-07</Data>
+    </EventData>
+  </Event>
+  <Event>
+    <System>
+      <Provider Name="Microsoft-Windows-Security-Auditing"/>
+      <EventID>4625</EventID>
+      <TimeCreated SystemTime="2026-03-18T04:15:26.000Z"/>
+      <Computer>win-dc-01</Computer>
+    </System>
+    <EventData>
+      <Data Name="TargetUserName">administrator</Data>
+      <Data Name="IpAddress">45.155.205.77</Data>
+      <Data Name="LogonType">3</Data>
+      <Data Name="Status">0xc000006d</Data>
+      <Data Name="WorkstationName">WIN-FIN-07</Data>
+    </EventData>
+  </Event>
+  <Event>
+    <System>
+      <Provider Name="Microsoft-Windows-Security-Auditing"/>
+      <EventID>4625</EventID>
+      <TimeCreated SystemTime="2026-03-18T04:16:10.000Z"/>
+      <Computer>win-dc-01</Computer>
+    </System>
+    <EventData>
+      <Data Name="TargetUserName">a.hassan</Data>
+      <Data Name="IpAddress">45.155.205.77</Data>
+      <Data Name="LogonType">3</Data>
+      <Data Name="Status">0xc000006d</Data>
+      <Data Name="WorkstationName">WIN-FIN-07</Data>
+    </EventData>
+  </Event>
+  <Event>
+    <System>
+      <Provider Name="Microsoft-Windows-Security-Auditing"/>
+      <EventID>4625</EventID>
+      <TimeCreated SystemTime="2026-03-18T04:16:18.000Z"/>
+      <Computer>win-dc-01</Computer>
+    </System>
+    <EventData>
+      <Data Name="TargetUserName">a.hassan</Data>
+      <Data Name="IpAddress">45.155.205.77</Data>
+      <Data Name="LogonType">3</Data>
+      <Data Name="Status">0xc000006d</Data>
+      <Data Name="WorkstationName">WIN-FIN-07</Data>
+    </EventData>
+  </Event>
+  <Event>
+    <System>
+      <Provider Name="Microsoft-Windows-Security-Auditing"/>
+      <EventID>4625</EventID>
+      <TimeCreated SystemTime="2026-03-18T04:16:26.000Z"/>
+      <Computer>win-dc-01</Computer>
+    </System>
+    <EventData>
+      <Data Name="TargetUserName">a.hassan</Data>
+      <Data Name="IpAddress">45.155.205.77</Data>
+      <Data Name="LogonType">3</Data>
+      <Data Name="Status">0xc000006d</Data>
+      <Data Name="WorkstationName">WIN-FIN-07</Data>
+    </EventData>
+  </Event>
+  <Event>
+    <System>
+      <Provider Name="Microsoft-Windows-Security-Auditing"/>
+      <EventID>4625</EventID>
+      <TimeCreated SystemTime="2026-03-18T04:17:10.000Z"/>
+      <Computer>win-dc-01</Computer>
+    </System>
+    <EventData>
+      <Data Name="TargetUserName">m.saleh</Data>
+      <Data Name="IpAddress">45.155.205.77</Data>
+      <Data Name="LogonType">3</Data>
+      <Data Name="Status">0xc000006d</Data>
+      <Data Name="WorkstationName">WIN-FIN-07</Data>
+    </EventData>
+  </Event>
+  <Event>
+    <System>
+      <Provider Name="Microsoft-Windows-Security-Auditing"/>
+      <EventID>4625</EventID>
+      <TimeCreated SystemTime="2026-03-18T04:17:18.000Z"/>
+      <Computer>win-dc-01</Computer>
+    </System>
+    <EventData>
+      <Data Name="TargetUserName">m.saleh</Data>
+      <Data Name="IpAddress">45.155.205.77</Data>
+      <Data Name="LogonType">3</Data>
+      <Data Name="Status">0xc000006d</Data>
+      <Data Name="WorkstationName">WIN-FIN-07</Data>
+    </EventData>
+  </Event>
+  <Event>
+    <System>
+      <Provider Name="Microsoft-Windows-Security-Auditing"/>
+      <EventID>4625</EventID>
+      <TimeCreated SystemTime="2026-03-18T04:17:26.000Z"/>
+      <Computer>win-dc-01</Computer>
+    </System>
+    <EventData>
+      <Data Name="TargetUserName">m.saleh</Data>
+      <Data Name="IpAddress">45.155.205.77</Data>
+      <Data Name="LogonType">3</Data>
+      <Data Name="Status">0xc000006d</Data>
+      <Data Name="WorkstationName">WIN-FIN-07</Data>
+    </EventData>
+  </Event>
+  <Event>
+    <System>
+      <Provider Name="Microsoft-Windows-Security-Auditing"/>
+      <EventID>4625</EventID>
+      <TimeCreated SystemTime="2026-03-18T04:18:10.000Z"/>
+      <Computer>win-dc-01</Computer>
+    </System>
+    <EventData>
+      <Data Name="TargetUserName">backup</Data>
+      <Data Name="IpAddress">45.155.205.77</Data>
+      <Data Name="LogonType">3</Data>
+      <Data Name="Status">0xc000006d</Data>
+      <Data Name="WorkstationName">WIN-FIN-07</Data>
+    </EventData>
+  </Event>
+  <Event>
+    <System>
+      <Provider Name="Microsoft-Windows-Security-Auditing"/>
+      <EventID>4625</EventID>
+      <TimeCreated SystemTime="2026-03-18T04:18:18.000Z"/>
+      <Computer>win-dc-01</Computer>
+    </System>
+    <EventData>
+      <Data Name="TargetUserName">backup</Data>
+      <Data Name="IpAddress">45.155.205.77</Data>
+      <Data Name="LogonType">3</Data>
+      <Data Name="Status">0xc000006d</Data>
+      <Data Name="WorkstationName">WIN-FIN-07</Data>
+    </EventData>
+  </Event>
+  <Event>
+    <System>
+      <Provider Name="Microsoft-Windows-Security-Auditing"/>
+      <EventID>4625</EventID>
+      <TimeCreated SystemTime="2026-03-18T04:18:26.000Z"/>
+      <Computer>win-dc-01</Computer>
+    </System>
+    <EventData>
+      <Data Name="TargetUserName">backup</Data>
+      <Data Name="IpAddress">45.155.205.77</Data>
+      <Data Name="LogonType">3</Data>
+      <Data Name="Status">0xc000006d</Data>
+      <Data Name="WorkstationName">WIN-FIN-07</Data>
+    </EventData>
+  </Event>
+</Events>

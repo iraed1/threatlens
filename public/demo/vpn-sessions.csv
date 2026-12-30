@@ -1,0 +1,3 @@
+timestamp,host,user,src_ip,action,outcome,message
+2026-03-18T11:02:00Z,vpn-gw-01,a.hassan,198.51.100.24,vpn_login,success,VPN session established
+2026-03-18T04:33:18Z,vpn-gw-01,a.hassan,103.145.12.9,vpn_login,success,VPN session established from unusual geography

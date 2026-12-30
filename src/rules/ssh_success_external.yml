@@ -1,0 +1,26 @@
+title: Successful SSH Login From External Address
+id: tl-ssh-success-external
+status: experimental
+description: Successful SSH authentication sourced from a non-RFC1918 address. Useful as a pivot after brute-force alerts.
+author: Raed Alomari
+level: medium
+tags:
+  - attack.initial_access
+  - attack.t1133
+  - attack.t1078
+logsource:
+  product: linux
+  service: sshd
+detection:
+  selection:
+    action: ssh_login
+    outcome: success
+  filter_private:
+    srcIp|cidr:
+      - 10.0.0.0/8
+      - 172.16.0.0/12
+      - 192.168.0.0/16
+      - 127.0.0.0/8
+  condition: selection and not filter_private
+falsepositives:
+  - Administrators connecting from home ISP addresses

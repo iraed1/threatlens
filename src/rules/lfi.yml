@@ -1,0 +1,23 @@
+title: Local File Inclusion Probe
+id: tl-web-lfi
+status: stable
+description: Request attempts to include local files or PHP wrappers such as php://filter or /etc/passwd.
+author: Raed Alomari
+level: high
+tags:
+  - attack.initial_access
+  - attack.t1190
+logsource:
+  category: webserver
+detection:
+  selection:
+    url|contains:
+      - php://filter
+      - /etc/passwd
+      - /etc/shadow
+      - boot.ini
+      - win.ini
+      - file://
+  condition: selection
+falsepositives:
+  - Vulnerability scanners
