@@ -1,0 +1,19 @@
+title: Member Added to Privileged Windows Group
+id: tl-win-4732
+status: stable
+description: Event 4732 records a member added to a local security-enabled group, often Administrators.
+author: Raed Alomari
+level: critical
+tags:
+  - attack.privilege_escalation
+  - attack.persistence
+  - attack.t1098
+logsource:
+  product: windows
+  service: security
+detection:
+  selection:
+    EventID: 4732
+  condition: selection
+falsepositives:
+  - Authorized privilege grants

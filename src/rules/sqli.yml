@@ -1,0 +1,26 @@
+title: SQL Injection Attempt in HTTP Request
+id: tl-web-sqli
+status: stable
+description: Request URI contains classic SQL injection tokens such as UNION SELECT, OR 1=1, or comment sequences.
+author: Raed Alomari
+level: high
+tags:
+  - attack.initial_access
+  - attack.t1190
+logsource:
+  category: webserver
+detection:
+  selection:
+    url|contains:
+      - UNION SELECT
+      - union select
+      - "' OR '1'='1"
+      - OR 1=1
+      - SLEEP(
+      - WAITFOR DELAY
+      - information_schema
+      - "'--"
+  condition: selection
+falsepositives:
+  - Security scanners operated by the organization
+  - Application search boxes containing SQL keywords

@@ -1,0 +1,22 @@
+title: SSH Brute Force Against Linux Host
+id: tl-ssh-brute-force
+status: stable
+description: Detects a burst of failed SSH authentications from the same source IP, consistent with password guessing against sshd.
+author: Raed Alomari
+level: high
+tags:
+  - attack.credential_access
+  - attack.t1110
+  - attack.t1110.001
+logsource:
+  product: linux
+  service: sshd
+detection:
+  selection:
+    action: ssh_login
+    outcome: failure
+  timeframe: 10m
+  condition: selection | count() by srcIp > 8
+falsepositives:
+  - Misconfigured automation with stale credentials
+  - Vulnerability scanners using default SSH checks

@@ -1,0 +1,23 @@
+title: Special Privileges Assigned to New Logon
+id: tl-win-4672
+status: experimental
+description: Event 4672 indicates a logon was granted sensitive privileges such as SeDebugPrivilege.
+author: Raed Alomari
+level: medium
+tags:
+  - attack.privilege_escalation
+  - attack.t1078
+logsource:
+  product: windows
+  service: security
+detection:
+  selection:
+    EventID: 4672
+  filter_system:
+    TargetUserName:
+      - SYSTEM
+      - LOCAL SERVICE
+      - NETWORK SERVICE
+  condition: selection and not filter_system
+falsepositives:
+  - Routine administrator logons

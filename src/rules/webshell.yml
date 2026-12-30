@@ -1,0 +1,30 @@
+title: Probable Webshell Access
+id: tl-web-shell
+status: stable
+description: Requests to common webshell filenames or command parameters on a web server.
+author: Raed Alomari
+level: critical
+tags:
+  - attack.persistence
+  - attack.t1505.003
+  - attack.command_and_control
+  - attack.t1071.001
+logsource:
+  category: webserver
+detection:
+  selection_path:
+    url|re: '(?i)(/uploads?/|/tmp/|/images/).*\.(php|asp|aspx|jsp)'
+  selection_name:
+    url|contains:
+      - shell.php
+      - cmd.php
+      - c99.php
+      - r57.php
+      - .thumbs.php
+      - ws.php
+      - b374k
+  selection_cmd:
+    url|re: '(?i)(\?|&)(cmd|exec|command|c)=.+'
+  condition: selection_name or (selection_path and selection_cmd)
+falsepositives:
+  - Legitimate admin panels with a cmd parameter

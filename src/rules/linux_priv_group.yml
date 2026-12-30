@@ -1,0 +1,23 @@
+title: User Added to Privileged Linux Group
+id: tl-linux-priv-group
+status: stable
+description: An account was added to sudo, wheel, or adm.
+author: Raed Alomari
+level: high
+tags:
+  - attack.privilege_escalation
+  - attack.persistence
+  - attack.t1098
+logsource:
+  product: linux
+detection:
+  selection:
+    action: group_add
+    group|contains:
+      - sudo
+      - wheel
+      - adm
+      - root
+  condition: selection
+falsepositives:
+  - Legitimate administrator onboarding

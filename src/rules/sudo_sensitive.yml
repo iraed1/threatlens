@@ -1,0 +1,29 @@
+title: Sensitive Command Executed via sudo
+id: tl-sudo-sensitive
+status: stable
+description: sudo used to read credential stores, alter accounts, or spawn an interactive root shell.
+author: Raed Alomari
+level: high
+tags:
+  - attack.privilege_escalation
+  - attack.t1548.003
+  - attack.t1003.008
+logsource:
+  product: linux
+detection:
+  selection_sudo:
+    action: sudo
+  selection_cmd:
+    CommandLine|contains:
+      - /etc/shadow
+      - /etc/sudoers
+      - useradd
+      - usermod
+      - visudo
+      - /bin/bash
+      - /bin/sh
+      - chmod 4755
+      - passwd
+  condition: selection_sudo and selection_cmd
+falsepositives:
+  - Authorized system administration

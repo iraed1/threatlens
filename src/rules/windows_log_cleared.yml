@@ -1,0 +1,18 @@
+title: Windows Audit Log Cleared
+id: tl-win-1102
+status: stable
+description: Event 1102 is generated when the Security audit log is cleared. This is a high-confidence defense-evasion signal.
+author: Raed Alomari
+level: critical
+tags:
+  - attack.defense_evasion
+  - attack.t1070.001
+logsource:
+  product: windows
+  service: security
+detection:
+  selection:
+    EventID: 1102
+  condition: selection
+falsepositives:
+  - Rare authorized log maintenance

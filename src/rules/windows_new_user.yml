@@ -1,0 +1,18 @@
+title: Windows User Account Created
+id: tl-win-4720
+status: stable
+description: Security Event 4720 indicates a new user account was created.
+author: Raed Alomari
+level: high
+tags:
+  - attack.persistence
+  - attack.t1136
+logsource:
+  product: windows
+  service: security
+detection:
+  selection:
+    EventID: 4720
+  condition: selection
+falsepositives:
+  - HR-driven account provisioning
